@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sergeantx.co.za/sitemap.xml

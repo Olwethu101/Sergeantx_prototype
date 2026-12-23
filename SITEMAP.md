@@ -1,0 +1,30 @@
+# SergeantX page inventory
+
+- Homepage: index.html
+- pages/about.html — About SergeantX
+- pages/expertise.html — Our Expertise
+- pages/team.html — Our Team
+- pages/process.html — Our Process
+- pages/why-sergeantx.html — Why SergeantX
+- pages/services/index.html — Our Services
+- pages/services/it-support.html — IT Support & Repairs
+- pages/services/pc-hardware.html — PC & Hardware Solutions
+- pages/services/software.html — Software Solutions
+- pages/services/data-solutions.html — Data Solutions
+- pages/services/maintenance.html — Computer Maintenance
+- pages/services/networking.html — Network Solutions
+- pages/web-solutions/index.html — Web & Digital Solutions
+- pages/web-solutions/website-packages.html — Website Creation Packages
+- pages/web-solutions/hosting.html — Hosting Packages
+- pages/web-solutions/domains-email.html — Domains & Business Email
+- pages/web-solutions/maintenance.html — Website Maintenance
+- pages/work/index.html — Our Work
+- pages/work/project-template.html — Project Case Study
+- pages/testimonials.html — Client Feedback
+- pages/faqs.html — Frequently Asked Questions
+- pages/insights/index.html — Technology Insights
+- pages/insights/computer-care.html — Simple habits that help keep a computer running smoothly
+- pages/insights/small-business-website.html — What every small-business website should make clear
+- pages/insights/safer-accounts.html — Everyday steps to make your accounts safer
+- pages/contact.html — Contact SergeantX
+- pages/request-quote.html — Request a Quote
